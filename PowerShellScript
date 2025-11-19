@@ -1,0 +1,2 @@
+$UserVar = Read-Host "Enter username"
+Get-ADUser -Identity $UserVar -Properties Manager, Organization, Department, PasswordExpired, PasswordLastSet, PasswordNeverExpires, LockedOut
